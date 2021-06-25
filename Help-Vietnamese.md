@@ -15,6 +15,7 @@
 ?bot stats: Xem thống kê bot
 ?invite: Mời bot
 ?ping
+?prefix: đổi prefix cho bot
 ```
 
 ### Chat
