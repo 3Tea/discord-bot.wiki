@@ -62,6 +62,14 @@ Xem thời tiết
 ?wt5 [local]
 ?weather5 [local]
 ```
+### Games
+```
+?youtube || ?yt : Mở youtube ngay trong voice
+?["fishington", "ft"]: Chơi game fishington 
+?["poker", "pk"]: Chơi game poker 18+
+?["betrayal", "bt"]: Chơi game Betrayal
+```
+
 
 ### Utils
 
