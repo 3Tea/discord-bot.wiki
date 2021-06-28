@@ -1,6 +1,6 @@
 ## Powered by
 
-[![DS112](https://i.imgur.com/iXgnqXG.png)](https://github.com/3Tea)
+`[![DS112](https://i.imgur.com/iXgnqXG.png)](https://github.com/3Tea)`
 
 ## Câu lệnh
 
