@@ -6,7 +6,7 @@
 
 ### Chức năng nghe nhạc
 
--   Đang bảo trì
+-   Có thể sử dụng, nhưng mà dùng dùng, sập server 😂😂😂
 
 ### Bot
 
@@ -16,6 +16,16 @@
 ?invite: Mời bot
 ?ping
 ?prefix: đổi prefix cho bot
+?info: Xem thông tin bot
+```
+
+### Ranking
+```
+?guild: xem xếp hạng server
+?guild top [number or not]: xem top những guild có xếp hạng cao nhất
+?guild member [number or not]: xem top member trong guild
+?rank [tag or not]: xem xếp hạng của mình hoặc người khác,
+?rank top [number or not]: xem top những người có xếp hạng cao nhất của tất cả sserver
 ```
 
 ### Chat
@@ -57,12 +67,16 @@ Tự động tạo kênh thoại rồi xóa: Chỉ cần tạo 1 kênh thoạt b
 Xem thời tiết
 
 ```
-?wt [local]
+?wt [local] : xem thời tiết hôm nay
 ?weather [local]
-?wt5 [local]
+?wt1 [local]: ngày mai
+?wt5 [local]: 5 ngày tiếp theo
 ?weather5 [local]
 ```
 ### Games
+
+**Chơi trong voice**
+
 ```
 ?youtube || ?yt : Mở youtube ngay trong voice
 ?["fishington", "ft"]: Chơi game fishington 
@@ -70,21 +84,48 @@ Xem thời tiết
 ?["betrayal", "bt"]: Chơi game Betrayal
 ```
 
-
-### Utils
+**Chơi trong kênh chat**
 
 ```
-?anime [name]
-?steal-emoji [emoji]
+?game-snake
+
+?game-hangman
+
+?game-connect4
+
+?game-chess
+
+?game-tictactoe
+
+?game 2048
+```
+
+### Game kiếm coin
+
+```
+Kiểm tra: ?wallet hoặc ?wl
+Lệnh chơi game tài xỉu
+
+**?tx tai 100** hoặc **?taixiu tai 100** : câu này có nghĩa là đặt tài **100** 
+**tx**: tài xỉu
+**tai** : chọn tai hoặc xiu
+**100**: số tiền muốn đặt cược, tối thiểu 100, tối đa 1000
+```
+
+### Utils -  Các lệnh khác
+
+```
+?anime [name] : Lấy thông tin anime, nhập tên và trải nghiệm
+?steal-emoji [emoji]: Add emoji từ server khác vào server mình (MOD, ADMIN)
 ?trans [any language] : dịch bất kỳ ngôn ngữ nào qua tiếng Việt
 ?["dictionary", "urban-dictionary", "urban"] [word]
 ```
 
+### Images GIF [10/07/2021]
+
+clap, cry, eat, gag, haha, hug, kiss, lick, pat, shy, slap
+
 ### Memes
-
-:small_red_triangle_down: Major outage
-
-### Images
 
 :small_red_triangle_down: Major outage
 
